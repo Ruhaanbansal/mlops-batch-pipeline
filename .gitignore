@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Pipeline outputs (regenerated on each run — don't commit run artifacts)
+# Uncomment the lines below if you prefer NOT to commit sample outputs:
+# metrics.json
+# run.log
+# run2.log
+# metrics2.json
+
+# Temp test files
+bad_config.yaml
+empty.csv
+metrics_err*.json
+run_err*.log

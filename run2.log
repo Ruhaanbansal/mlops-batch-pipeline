@@ -1,0 +1,15 @@
+2026-03-25 12:12:28 INFO Job started
+2026-03-25 12:12:28 INFO Arguments: input=data.csv, config=config.yaml, output=metrics2.json, log_file=run2.log
+2026-03-25 12:12:28 INFO Loading config from: config.yaml
+2026-03-25 12:12:28 INFO Config loaded: seed=42, window=5, version=v1
+2026-03-25 12:12:28 INFO NumPy random seed set to 42
+2026-03-25 12:12:28 INFO Loading dataset from: data.csv
+2026-03-25 12:12:28 INFO Rows loaded: 10000
+2026-03-25 12:12:28 INFO Computing rolling mean (window=5)
+2026-03-25 12:12:28 INFO Rolling mean computed. NaN rows (first window-1): 4
+2026-03-25 12:12:28 INFO Generating signals (close > rolling_mean → 1, else 0)
+2026-03-25 12:12:28 INFO Signals generated. Valid signal rows: 9996 / 10000
+2026-03-25 12:12:28 INFO Computing metrics
+2026-03-25 12:12:28 INFO Metrics: rows_processed=10000, signal_rate=0.4991, latency_ms=45
+2026-03-25 12:12:28 INFO Metrics written to: metrics2.json
+2026-03-25 12:12:28 INFO Job completed successfully
